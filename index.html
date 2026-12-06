@@ -1,191 +1,431 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="vi">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#fff8f1">
-    <meta name="description" content="Prototype lựa chọn giao hàng hoặc nhận tại cửa hàng cho Abby.">
-    <title>Thông tin nhận hàng | Abby</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="#" aria-label="Abby - trang chủ">
-          <span class="brand-mark" aria-hidden="true">a</span>
-          <span>abby<span class="brand-period">.</span></span>
-          <span class="demo-label">DEMO</span>
-        </a>
-        <div class="header-title">
-          <span class="eyebrow">GIỎ HÀNG CỦA BẠN</span>
-          <h1>Thông tin nhận hàng</h1>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Labs | Vũ Thị Ngọc Ánh</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #E3B6B7;
+            color: #30231D;
+            line-height: 1.7;
+        }
+
+        main {
+            max-width: 1150px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        header {
+            background: #50271F;
+            color: #F8F4DD;
+            padding: 35px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .avatar {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: #E5DDA9;
+            color: #50271F;
+            display: grid;
+            place-items: center;
+            font-size: 32px;
+            font-weight: bold;
+            object-fit: cover;
+        }
+
+        h1 {
+            margin: 5px 0;
+        }
+
+        header a {
+            color: #E5DDA9;
+        }
+
+        .intro, .reflection {
+            background: #F8F4DD;
+            padding: 25px;
+            border-radius: 16px;
+            margin: 25px 0;
+        }
+
+        .labs {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(280px, 1fr)
+            );
+            gap: 20px;
+        }
+
+        .lab {
+            background: #F8F4DD;
+            border-radius: 16px;
+            padding: 22px;
+            border: 1px solid #A19450;
+        }
+
+        .lab h2 {
+            margin-top: 0;
+            color: #50271F;
+        }
+
+        .exercise {
+            display: block;
+            padding: 10px 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            background: #E5DDA9;
+            color: #50271F;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .exercise:hover {
+            background: #50271F;
+            color: #F8F4DD;
+            transform: translateX(3px);
+        }
+
+        .knowledge {
+            border-top: 1px solid #A19450;
+            margin-top: 20px;
+            padding-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #50271F;
+        }
+
+        footer a {
+            color: #50271F;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <header>
+        <div class="avatar">NA</div>
+
+        <div>
+            <p>UEH | E-COMMERCE</p>
+
+            <h1>JavaScript Labs Portfolio</h1>
+
+            <h2>Vũ Thị Ngọc Ánh</h2>
+
+            <p>
+                MSSV: 87243020289 <br>
+                Lớp: 26C3INF50902701 <br>
+                Ngành: Thương mại điện tử
+            </p>
+
+            <a href="https://github.com/chloe8724"
+               target="_blank">
+                GitHub cá nhân
+            </a>
         </div>
-        <div class="header-help">
-          <span class="help-icon" aria-hidden="true">?</span>
-          <span>Cần hỗ trợ?</span>
-        </div>
-      </div>
-      <nav class="checkout-progress" aria-label="Tiến trình đặt hàng">
-        <ol>
-          <li class="progress-step is-complete"><span class="step-number">✓</span><span>Giỏ hàng</span></li>
-          <li class="progress-line is-complete"></li>
-          <li class="progress-step is-current" aria-current="step"><span class="step-number">2</span><span>Nhận hàng</span></li>
-          <li class="progress-line"></li>
-          <li class="progress-step"><span class="step-number">3</span><span>Xác nhận</span></li>
-        </ol>
-      </nav>
     </header>
 
-    <main class="page-shell">
-      <div class="page-heading">
-        <div>
-          <p class="eyebrow">BƯỚC 2 / 3</p>
-          <h2>Chọn cách bạn muốn nhận hàng</h2>
-          <p class="muted">Chọn hình thức phù hợp và điền thông tin bên dưới nhé.</p>
-        </div>
-        <div class="secure-note"><span aria-hidden="true">●</span> Thông tin của bạn được bảo mật</div>
-      </div>
+    <!-- GIỚI THIỆU BẢN THÂN -->
 
-      <div class="checkout-layout">
-        <div class="main-column">
-          <section class="panel cart-panel" aria-labelledby="cart-heading">
-            <div class="section-heading">
-              <div>
-                <span class="section-kicker">01 · ĐƠN HÀNG</span>
-                <h2 id="cart-heading">Giỏ hàng <span class="item-count" id="item-count">(4 sản phẩm)</span></h2>
-              </div>
-              <span class="edit-cart-label">Giỏ hàng mẫu</span>
-            </div>
-            <div class="cart-list" id="cart-list" aria-live="polite"></div>
-            <div class="cart-total">
-              <span>Tổng tiền hàng</span>
-              <strong id="cart-total">0₫</strong>
-            </div>
-            <p class="demo-disclaimer">Sản phẩm và giá trong giỏ là dữ liệu minh họa, không phải giá bán được xác minh từ Abby.</p>
-          </section>
+    <section class="intro">
 
-          <section class="panel fulfillment-panel" aria-labelledby="fulfillment-heading">
-            <div class="section-heading">
-              <div>
-                <span class="section-kicker">02 · HÌNH THỨC</span>
-                <h2 id="fulfillment-heading">Bạn muốn nhận hàng thế nào?</h2>
-              </div>
+        <h2>Giới thiệu bản thân</h2>
+
+        <p>
+            Tôi là sinh viên ngành Thương mại điện tử
+            tại Đại học Kinh tế Thành phố Hồ Chí Minh.
+            Trang web này tổng hợp các bài thực hành
+            JavaScript trong quá trình học môn
+            Phát triển ứng dụng thương mại điện tử.
+        </p>
+
+    </section>
+
+    <h2>Danh sách bài thực hành</h2>
+
+    <div class="labs">
+
+        <!-- LAB 08 -->
+
+        <section class="lab">
+
+            <h2>Lab08</h2>
+
+            <h3>Language Foundations</h3>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough02.html">
+                8.2 Embedded JavaScript
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough03.html">
+                8.3 External JavaScript
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough04.html">
+                8.4 Using Noscript
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough05.html">
+                8.5 Browser Console
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough06.html">
+                8.6 Built-in JavaScript Objects
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough07.html">
+                8.7 Arrays
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough08.html">
+                8.8 JavaScript Functions
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough09.html">
+                8.9 Functions as Objects
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough10.html">
+                8.10 Creating JavaScript Objects
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough11.html">
+                8.11 Arrays of Objects
+            </a>
+
+            <a class="exercise"
+               href="Lab08/exercise.html">
+                Exercise - Travel Website
+            </a>
+
+            <div class="knowledge">
+
+                <h3>Kiến thức tiếp thu</h3>
+
+                <p>
+                    Hiểu cách sử dụng biến, mảng,
+                    hàm và đối tượng trong JavaScript.
+                    Biết cách sử dụng dữ liệu để
+                    tạo nội dung HTML tự động.
+                </p>
+
             </div>
 
-            <div class="method-options" role="radiogroup" aria-label="Hình thức nhận hàng">
-              <label class="method-card is-selected" data-method-card="delivery">
-                <input type="radio" name="fulfillment" value="delivery" checked>
-                <span class="method-icon delivery-icon" aria-hidden="true">
-                  <svg viewBox="0 0 48 48" fill="none"><path d="M5 13h23v21H5zM28 21h8l7 8v5H28z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="14" cy="36" r="4" fill="white" stroke="currentColor" stroke-width="2.4"/><circle cx="36" cy="36" r="4" fill="white" stroke="currentColor" stroke-width="2.4"/><path d="M33 21v8h10" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
-                </span>
-                <span class="method-copy"><strong>Giao hàng tận nơi</strong><small>Nhận sản phẩm tại địa chỉ của bạn</small></span>
-                <span class="radio-indicator" aria-hidden="true"></span>
-              </label>
-              <label class="method-card" data-method-card="pickup">
-                <input type="radio" name="fulfillment" value="pickup">
-                <span class="method-icon store-icon" aria-hidden="true">
-                  <svg viewBox="0 0 48 48" fill="none"><path d="M8 20h32v22H8zM5 20l4-13h30l4 13" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M5 20c0 3 2 5 5 5s5-2 5-5c0 3 2 5 5 5s5-2 5-5c0 3 2 5 5 5s5-2 5-5c0 3 2 5 5 5s5-2 5-5M18 42V30h12v12" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
-                </span>
-                <span class="method-copy"><strong>Nhận tại cửa hàng</strong><small>Chủ động đến cửa hàng Abby đã chọn</small></span>
-                <span class="radio-indicator" aria-hidden="true"></span>
-              </label>
+        </section>
+
+        <!-- LAB 09 -->
+
+        <section class="lab">
+
+            <h2>Lab09</h2>
+
+            <h3>DOM and Events</h3>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough01.html">
+                9.1 Basic DOM Selection
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough02.html">
+                9.2 DOM Family Relations
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough03.html">
+                9.3 Modifying DOM
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough04.html">
+                9.4 Simple Event Handling
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough05.html">
+                9.5 Responding to Load Events
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough06.html">
+                9.6 Debugging Events
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough07.html">
+                9.7 Working with Forms
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough08.html">
+                9.8 Form Validation
+            </a>
+
+            <div class="knowledge">
+
+                <h3>Kiến thức tiếp thu</h3>
+
+                <p>
+                    Biết cách truy xuất và thay đổi
+                    các phần tử HTML, xử lý sự kiện
+                    người dùng và kiểm tra dữ liệu
+                    trong biểu mẫu đăng ký.
+                </p>
+
             </div>
 
-            <section class="fulfillment-content" id="delivery-section" aria-labelledby="delivery-heading">
-              <div class="subsection-heading">
-                <span class="subsection-icon" aria-hidden="true">⌂</span>
-                <div><h3 id="delivery-heading">Thông tin người nhận</h3><p>Điền địa chỉ để chúng tôi giao hàng đến bạn.</p></div>
-              </div>
-              <form id="delivery-form" novalidate>
-                <div class="form-grid">
-                  <div class="field field-full">
-                    <label for="recipient-name">Họ và tên <span>*</span></label>
-                    <input id="recipient-name" name="name" autocomplete="name" placeholder="Ví dụ: Nguyễn Minh Anh" required>
-                    <small class="field-error" id="name-error"></small>
-                  </div>
-                  <div class="field">
-                    <label for="recipient-phone">Số điện thoại <span>*</span></label>
-                    <input id="recipient-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" required>
-                    <small class="field-error" id="phone-error"></small>
-                  </div>
-                  <div class="field">
-                    <label for="recipient-city">Tỉnh / thành phố <span>*</span></label>
-                    <input id="recipient-city" name="city" autocomplete="address-level1" placeholder="Ví dụ: TP. Hồ Chí Minh" required>
-                    <small class="field-error" id="city-error"></small>
-                  </div>
-                  <div class="field">
-                    <label for="recipient-district">Quận / huyện <span>*</span></label>
-                    <input id="recipient-district" name="district" autocomplete="address-level2" placeholder="Ví dụ: Quận 1" required>
-                    <small class="field-error" id="district-error"></small>
-                  </div>
-                  <div class="field">
-                    <label for="recipient-address">Địa chỉ cụ thể <span>*</span></label>
-                    <input id="recipient-address" name="address" autocomplete="street-address" placeholder="Số nhà, tên đường, phường / xã" required>
-                    <small class="field-error" id="address-error"></small>
-                  </div>
-                  <div class="field field-full">
-                    <label for="recipient-note">Ghi chú <span class="optional">(không bắt buộc)</span></label>
-                    <textarea id="recipient-note" name="note" rows="3" placeholder="Hướng dẫn giao hàng, thời gian nhận..."></textarea>
-                  </div>
-                </div>
-              </form>
-            </section>
+        </section>
 
-            <section class="fulfillment-content store-section" id="pickup-section" aria-labelledby="pickup-heading" hidden>
-              <div class="subsection-heading">
-                <span class="subsection-icon store-sub-icon" aria-hidden="true">⌖</span>
-                <div><h3 id="pickup-heading">Chọn cửa hàng nhận hàng</h3><p>Chọn khu vực và cửa hàng thuận tiện với bạn.</p></div>
-              </div>
-              <div class="store-controls">
-                <div class="region-tabs" role="group" aria-label="Lọc cửa hàng theo khu vực">
-                  <button class="region-button is-active" type="button" data-region="Hồ Chí Minh" aria-pressed="true">TP. Hồ Chí Minh <span>9</span></button>
-                  <button class="region-button" type="button" data-region="Hà Nội" aria-pressed="false">Hà Nội <span>7</span></button>
-                </div>
-                <label class="store-search">
-                  <span class="visually-hidden">Tìm cửa hàng theo tên hoặc địa chỉ</span>
-                  <span aria-hidden="true">⌕</span>
-                  <input id="store-search" type="search" placeholder="Tìm tên hoặc địa chỉ cửa hàng...">
-                </label>
-              </div>
-              <p class="store-count" id="store-count" aria-live="polite"></p>
-              <div class="store-list" id="store-list" aria-live="polite"></div>
-              <p class="store-data-note">Danh sách minh họa theo dữ liệu được cung cấp; không phản ánh tồn kho thực tế.</p>
-            </section>
-          </section>
-        </div>
+        <!-- LAB 10 -->
 
-        <aside class="summary-column" aria-label="Tóm tắt đơn hàng">
-          <section class="panel summary-panel">
-            <div class="section-heading">
-              <div><span class="section-kicker">TÓM TẮT</span><h2>Đơn hàng của bạn</h2></div>
+        <section class="lab">
+
+            <h2>Lab10</h2>
+
+            <h3>jQuery</h3>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough01.html">
+                10.1 Setting Up jQuery
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough01.html">
+                10.2 Basic Selectors
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough03.html">
+                10.3 Advanced Selectors
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough04.html">
+                10.4 Event Listeners
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough05.html">
+                10.5 Inserting DOM Elements
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough06.html">
+                10.6 Simple Animation
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough07.html">
+                10.7 More Animation
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough08.html">
+                10.8 Complex Animations
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough09.html">
+                10.9 GET Requests
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough10.html">
+                10.10 jqXHR Handling
+            </a>
+
+            <div class="knowledge">
+
+                <h3>Kiến thức tiếp thu</h3>
+
+                <p>
+                    Biết sử dụng thư viện jQuery
+                    để thao tác DOM, xử lý sự kiện,
+                    tạo hiệu ứng và lấy dữ liệu
+                    từ API bằng AJAX.
+                </p>
+
             </div>
-            <div class="summary-products">
-              <span><span class="summary-dot"></span>Tạm tính sản phẩm</span>
-              <strong id="summary-subtotal">0₫</strong>
-            </div>
-            <div class="summary-divider"></div>
-            <div class="summary-delivery">
-              <span class="summary-label">HÌNH THỨC NHẬN HÀNG</span>
-              <div class="summary-method"><span class="summary-method-icon" id="summary-method-icon" aria-hidden="true">↗</span><strong id="summary-method">Giao hàng tận nơi</strong></div>
-              <p id="summary-destination" class="summary-destination">Vui lòng nhập địa chỉ giao hàng.</p>
-            </div>
-            <div class="summary-divider"></div>
-            <div class="summary-total"><span>Tổng cộng</span><strong id="summary-total">0₫</strong></div>
-            <p class="shipping-note"><span aria-hidden="true">ⓘ</span> Phí giao hàng (nếu có) sẽ được xác nhận sau.</p>
-            <button class="confirm-button" id="confirm-button" type="button">
-              Xác nhận thông tin nhận hàng <span aria-hidden="true">→</span>
-            </button>
-            <p class="terms-note">Bằng việc xác nhận, bạn đồng ý với các điều khoản sử dụng của bản demo.</p>
-            <div class="confirmation-message" id="confirmation-message" role="status" aria-live="polite" hidden></div>
-          </section>
-          <div class="help-card"><span class="help-card-icon" aria-hidden="true">♡</span><div><strong>Cần Abby hỗ trợ?</strong><p>Đội ngũ hỗ trợ luôn sẵn sàng giúp bạn.</p></div><span aria-hidden="true">→</span></div>
-        </aside>
-      </div>
-      <footer class="site-footer">© 2026 Abby Delivery & Store Pickup UI <span>·</span> Bản mô phỏng phục vụ mục đích học tập</footer>
-    </main>
-  </body>
+
+        </section>
+
+    </div>
+
+    <!-- CẢM NHẬN CÁ NHÂN -->
+
+    <section class="reflection">
+
+        <h2>Cảm nhận cá nhân</h2>
+
+        <p>
+            Qua ba bài Lab, tôi hiểu rõ hơn cách
+            JavaScript giúp website trở nên tương tác.
+            Kiến thức về mảng và đối tượng có thể
+            áp dụng để quản lý danh sách sản phẩm.
+            DOM và sự kiện giúp xây dựng giỏ hàng,
+            xử lý biểu mẫu đăng ký và đặt hàng.
+            jQuery hỗ trợ tạo hiệu ứng và lấy dữ liệu
+            mà không cần tải lại toàn bộ trang.
+            Quá trình thực hành cũng giúp tôi cải thiện
+            khả năng tìm và sửa lỗi mã nguồn.
+            Đây là nền tảng để tôi tiếp tục phát triển
+            các website thương mại điện tử trong
+            những dự án tiếp theo.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Vũ Thị Ngọc Ánh | 87243020289 | UEH</p>
+
+        <a href="../index.html">
+            Quay về Portfolio chính
+        </a>
+
+        |
+
+        <a href="https://github.com/chloe8724/ecommerce-labs"
+           target="_blank">
+            Xem mã nguồn GitHub
+        </a>
+
+    </footer>
+
+</main>
+
+</body>
 </html>

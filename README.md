@@ -1,52 +1,150 @@
-# Abby – Delivery & Store Pickup UI
+# JAVASCRIPT LABS PORTFOLIO
 
-Prototype giao diện lựa chọn giao hàng hoặc nhận tại cửa hàng, phục vụ bài tập môn Phát triển ứng dụng WEB/TMĐT. Đây **không phải website chính thức của Abby**; trang không gửi đơn hàng, thanh toán, gọi API hay đọc tồn kho thực tế.
+## 1. Thông tin sinh viên
 
-## Chạy website
+- Họ và tên: Vũ Thị Ngọc Ánh
+- MSSV: 87243020289
+- Lớp: 26C3INF50902701
+- Ngành: Thương mại điện tử
+- Trường: Đại học Kinh tế TP. Hồ Chí Minh (UEH)
+- Môn học: Phát triển ứng dụng thương mại điện tử
+- Giảng viên: Nguyễn Mạnh Tuấn
 
-1. Giải nén hoặc mở thư mục `abby-pickup-ui`.
-2. Mở `index.html` trực tiếp bằng Chrome, Edge hoặc Firefox. Không cần cài đặt, server, backend hay cơ sở dữ liệu.
-3. Có thể ngắt Internet sau khi tải trang; font chữ sẽ dùng font dự phòng nếu Google Fonts không truy cập được.
+## 2. Mục tiêu bài thực hành
 
-## Cấu trúc
+- Nắm vững kiến thức cơ bản về JavaScript.
+- Sử dụng biến, mảng, hàm và đối tượng.
+- Thao tác với DOM và xử lý sự kiện.
+- Kiểm tra dữ liệu biểu mẫu.
+- Sử dụng jQuery để tạo hiệu ứng tương tác.
+- Sử dụng AJAX để lấy dữ liệu từ API.
+- Triển khai website thông qua GitHub Pages.
 
-- `index.html`: cấu trúc semantic, giỏ hàng, lựa chọn phương thức nhận, biểu mẫu và tóm tắt đơn.
-- `css/style.css`: màu sắc, bố cục, trạng thái tương tác và responsive cho desktop/mobile.
-- `js/script.js`: dữ liệu demo sản phẩm/cửa hàng, render giao diện, lọc/tìm cửa hàng, chọn phương thức, cập nhật tóm tắt và xác thực.
-- `images/`: bốn hình minh họa SVG tự tạo cho các sản phẩm mẫu.
-- `AI_USAGE.md`: ghi chú phạm vi nội dung có AI hỗ trợ và các điểm cần kiểm tra.
+## 3. Cấu trúc thư mục
 
-## Dữ liệu demo
+```text
+JavaScript-Labs/
+│
+├── Lab08/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── Các file HTML thực hành
+│
+├── Lab09/
+│   └── Mã nguồn và tài nguyên thực hành
+│
+├── Lab10/
+│   └── Mã nguồn và tài nguyên thực hành
+│
+├── index.html
+└── README.md
+```
 
-Giá và số lượng sản phẩm là dữ liệu minh họa, không phải giá Abby đã xác minh. Danh sách cửa hàng, địa chỉ, điện thoại và giờ hoạt động dùng đúng dữ liệu được cung cấp cho bài tập. Dữ liệu này chỉ phục vụ hiển thị prototype và không phản ánh tồn kho hoặc hoạt động thực tế.
+## 4. Nội dung bài thực hành
 
-## Các tương tác chính
+### Lab08 - Language Foundations
 
-- Chọn radio card để chuyển giữa giao hàng và nhận tại cửa hàng.
-- Nhập thông tin giao hàng; số điện thoại được kiểm tra theo định dạng số Việt Nam 10 chữ số, bắt đầu bằng `0`.
-- Chọn khu vực TP. Hồ Chí Minh hoặc Hà Nội, tìm cửa hàng theo tên/địa chỉ, rồi chọn hoặc bấm lại để bỏ chọn.
-- Nhấn **Xác nhận thông tin nhận hàng** để xem phản hồi inline. Xác nhận thành công chỉ là thông báo demo, không phát sinh đơn.
+Thực hành các kiến thức nền tảng của JavaScript.
 
-## Checklist kiểm tra trên Chrome
+- Embedded JavaScript
+- External JavaScript
+- Using Noscript
+- Browser Console
+- Built-in JavaScript Objects
+- Arrays
+- JavaScript Functions
+- Functions as Objects
+- Creating JavaScript Objects
+- Arrays of Objects
+- Exercise - Travel Website
 
-### Desktop
+### Lab09 - DOM and Events
 
-- [ ] Mở `index.html`, xác nhận CSS, JavaScript và bốn SVG hiển thị.
-- [ ] Giỏ hàng có bốn sản phẩm; tổng hàng là **253.000₫**.
-- [ ] Chuyển qua lại hai phương thức; chỉ biểu mẫu tương ứng hiển thị và tóm tắt cập nhật.
-- [ ] Thử tìm tên/địa chỉ cửa hàng ở từng khu vực; kiểm tra kết quả rỗng.
-- [ ] Chọn một cửa hàng, kiểm tra trạng thái được chọn và địa chỉ trong tóm tắt; bấm lần nữa để bỏ chọn.
-- [ ] Xác nhận khi thiếu trường/cửa hàng; kiểm tra lỗi hiển thị. Thử số điện thoại hợp lệ và không hợp lệ.
-- [ ] Điền thông tin hợp lệ cho mỗi phương thức; xác nhận chỉ hiện thông báo demo.
+Thực hành thao tác với các phần tử HTML
+và xử lý sự kiện người dùng.
 
-### Mobile
+- Basic DOM Selection
+- DOM Family Relations
+- Modifying DOM
+- Simple Event Handling
+- Responding to Load Events
+- Debugging Events
+- Working with Forms
+- Form Validation
 
-- [ ] Trong DevTools, chọn chế độ điện thoại (ví dụ 375px); xác nhận không có cuộn ngang.
-- [ ] Kiểm tra giỏ hàng, form và cửa hàng xếp một cột; nút đủ lớn để chạm.
-- [ ] Thử nhập bằng bàn phím điện thoại và hoàn tất các luồng xác nhận tương tự desktop.
+### Lab10 - jQuery
 
-## Giải thích để trình bày
+Thực hành sử dụng thư viện jQuery để xây dựng
+các chức năng tương tác trên website.
 
-- **HTML:** các vùng nội dung được chia bằng `header`, `main`, `section`, `aside`, `nav` và `footer`; radio input điều khiển hai lựa chọn; form có nhãn liên kết qua `for`/`id`; thông báo trạng thái sử dụng `aria-live`.
-- **CSS:** biến trong `:root` giúp quản lý bảng màu; Grid/Flexbox tạo bố cục; các media query tại 800px và 560px đưa trang về một cột và tối ưu form cho màn hình hẹp.
-- **JavaScript:** mảng `products` và `stores` là dữ liệu tĩnh. Hàm `renderStores()` lọc theo khu vực/từ khóa và tạo card DOM. Đối tượng `state` ghi nhớ phương thức, khu vực và cửa hàng đang chọn. Hàm `updateSummary()` đồng bộ lựa chọn với phần tóm tắt; `validateDelivery()` kiểm tra trường bắt buộc và số điện thoại trước khi hiển thị phản hồi demo.
+- Setting Up jQuery
+- Basic Selectors
+- Advanced Selectors
+- Event Listeners
+- Inserting DOM Elements
+- Simple Animation
+- More Animation
+- Complex Animations
+- GET Requests
+- jqXHR Handling
+
+## 5. Công nghệ sử dụng
+
+- HTML5
+- CSS3
+- JavaScript
+- jQuery
+- Bootstrap
+- AJAX
+- Visual Studio Code
+- GitHub
+- GitHub Pages
+
+## 6. Đường dẫn dự án
+
+- [GitHub Repository](https://github.com/chloe8724/ecommerce-labs)
+
+- [JavaScript Labs Portfolio](https://chloe8724.github.io/ecommerce-labs/JavaScript-Labs/)
+
+- [Lab08 - Language Foundations](https://chloe8724.github.io/ecommerce-labs/JavaScript-Labs/Lab08/lab08-walkthrough02.html)
+
+- [Lab09 - DOM and Events](https://chloe8724.github.io/ecommerce-labs/JavaScript-Labs/Lab09/lab09-walkthrough01.html)
+
+- [Lab10 - jQuery](https://chloe8724.github.io/ecommerce-labs/JavaScript-Labs/Lab10/lab10-walkthrough01.html)
+
+## 7. Hướng dẫn chạy chương trình
+
+### Cách 1: Sử dụng GitHub Pages
+
+1. Truy cập đường dẫn JavaScript Labs Portfolio.
+2. Chọn Lab muốn xem.
+3. Chọn bài thực hành tương ứng.
+4. Thực hiện các thao tác để kiểm tra kết quả.
+
+### Cách 2: Chạy trên máy tính
+
+1. Tải mã nguồn từ GitHub.
+2. Giải nén thư mục.
+3. Mở thư mục bằng Visual Studio Code.
+4. Mở file JavaScript-Labs/index.html bằng trình duyệt.
+5. Chọn bài thực hành muốn kiểm tra.
+
+Một số bài tập sử dụng API và thư viện trực tuyến
+cần có kết nối Internet.
+
+## 8. Ứng dụng trong thương mại điện tử
+
+Các kiến thức trong ba bài Lab có thể ứng dụng vào:
+
+- Hiển thị danh sách sản phẩm.
+- Xây dựng chức năng giỏ hàng.
+- Xử lý biểu mẫu đăng ký và đăng nhập.
+- Kiểm tra thông tin khách hàng.
+- Tạo hiệu ứng tương tác trên website.
+- Lấy dữ liệu sản phẩm từ API.
+- Cải thiện trải nghiệm người dùng.
+
+---
+
+Vũ Thị Ngọc Ánh | 87243020289 | UEH

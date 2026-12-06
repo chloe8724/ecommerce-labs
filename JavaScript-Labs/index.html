@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Labs | Vũ Thị Ngọc Ánh</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #E3B6B7;
+            color: #30231D;
+            line-height: 1.7;
+        }
+
+        main {
+            max-width: 1150px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        header {
+            background: #50271F;
+            color: #F8F4DD;
+            padding: 35px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .avatar {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: #E5DDA9;
+            color: #50271F;
+            display: grid;
+            place-items: center;
+            font-size: 32px;
+            font-weight: bold;
+            object-fit: cover;
+        }
+
+        h1 {
+            margin: 5px 0;
+        }
+
+        header a {
+            color: #E5DDA9;
+        }
+
+        .intro, .reflection {
+            background: #F8F4DD;
+            padding: 25px;
+            border-radius: 16px;
+            margin: 25px 0;
+        }
+
+        .labs {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(280px, 1fr)
+            );
+            gap: 20px;
+        }
+
+        .lab {
+            background: #F8F4DD;
+            border-radius: 16px;
+            padding: 22px;
+            border: 1px solid #A19450;
+        }
+
+        .lab h2 {
+            margin-top: 0;
+            color: #50271F;
+        }
+
+        .exercise {
+            display: block;
+            padding: 10px 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            background: #E5DDA9;
+            color: #50271F;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .exercise:hover {
+            background: #50271F;
+            color: #F8F4DD;
+            transform: translateX(3px);
+        }
+
+        .knowledge {
+            border-top: 1px solid #A19450;
+            margin-top: 20px;
+            padding-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #50271F;
+        }
+
+        footer a {
+            color: #50271F;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <header>
+        <div class="avatar">NA</div>
+
+        <div>
+            <p>UEH | E-COMMERCE</p>
+
+            <h1>JavaScript Labs Portfolio</h1>
+
+            <h2>Vũ Thị Ngọc Ánh</h2>
+
+            <p>
+                MSSV: 87243020289 <br>
+                Lớp: 26C3INF50902701 <br>
+                Ngành: Thương mại điện tử
+            </p>
+
+            <a href="https://github.com/chloe8724"
+               target="_blank">
+                GitHub cá nhân
+            </a>
+        </div>
+    </header>
+
+    <!-- GIỚI THIỆU BẢN THÂN -->
+
+    <section class="intro">
+
+        <h2>Giới thiệu bản thân</h2>
+
+        <p>
+            Tôi là sinh viên ngành Thương mại điện tử
+            tại Đại học Kinh tế Thành phố Hồ Chí Minh.
+            Trang web này tổng hợp các bài thực hành
+            JavaScript trong quá trình học môn
+            Phát triển ứng dụng thương mại điện tử.
+        </p>
+
+    </section>
+
+    <h2>Danh sách bài thực hành</h2>
+
+    <div class="labs">
+
+        <!-- LAB 08 -->
+
+        <section class="lab">
+
+            <h2>Lab08</h2>
+
+            <h3>Language Foundations</h3>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough02.html">
+                8.2 Embedded JavaScript
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough03.html">
+                8.3 External JavaScript
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough04.html">
+                8.4 Using Noscript
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough05.html">
+                8.5 Browser Console
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough06.html">
+                8.6 Built-in JavaScript Objects
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough07.html">
+                8.7 Arrays
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough08.html">
+                8.8 JavaScript Functions
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough09.html">
+                8.9 Functions as Objects
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough10.html">
+                8.10 Creating JavaScript Objects
+            </a>
+
+            <a class="exercise"
+               href="Lab08/lab08-walkthrough11.html">
+                8.11 Arrays of Objects
+            </a>
+
+            <a class="exercise"
+               href="Lab08/exercise.html">
+                Exercise - Travel Website
+            </a>
+
+            <div class="knowledge">
+
+                <h3>Kiến thức tiếp thu</h3>
+
+                <p>
+                    Hiểu cách sử dụng biến, mảng,
+                    hàm và đối tượng trong JavaScript.
+                    Biết cách sử dụng dữ liệu để
+                    tạo nội dung HTML tự động.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- LAB 09 -->
+
+        <section class="lab">
+
+            <h2>Lab09</h2>
+
+            <h3>DOM and Events</h3>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough01.html">
+                9.1 Basic DOM Selection
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough02.html">
+                9.2 DOM Family Relations
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough03.html">
+                9.3 Modifying DOM
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough04.html">
+                9.4 Simple Event Handling
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough05.html">
+                9.5 Responding to Load Events
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough06.html">
+                9.6 Debugging Events
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough07.html">
+                9.7 Working with Forms
+            </a>
+
+            <a class="exercise"
+               href="Lab09/lab09-walkthrough08.html">
+                9.8 Form Validation
+            </a>
+
+            <div class="knowledge">
+
+                <h3>Kiến thức tiếp thu</h3>
+
+                <p>
+                    Biết cách truy xuất và thay đổi
+                    các phần tử HTML, xử lý sự kiện
+                    người dùng và kiểm tra dữ liệu
+                    trong biểu mẫu đăng ký.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- LAB 10 -->
+
+        <section class="lab">
+
+            <h2>Lab10</h2>
+
+            <h3>jQuery</h3>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough01.html">
+                10.1 Setting Up jQuery
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough01.html">
+                10.2 Basic Selectors
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough03.html">
+                10.3 Advanced Selectors
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough04.html">
+                10.4 Event Listeners
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough05.html">
+                10.5 Inserting DOM Elements
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough06.html">
+                10.6 Simple Animation
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough07.html">
+                10.7 More Animation
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough08.html">
+                10.8 Complex Animations
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough09.html">
+                10.9 GET Requests
+            </a>
+
+            <a class="exercise"
+               href="Lab10/lab10-walkthrough10.html">
+                10.10 jqXHR Handling
+            </a>
+
+            <div class="knowledge">
+
+                <h3>Kiến thức tiếp thu</h3>
+
+                <p>
+                    Biết sử dụng thư viện jQuery
+                    để thao tác DOM, xử lý sự kiện,
+                    tạo hiệu ứng và lấy dữ liệu
+                    từ API bằng AJAX.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- CẢM NHẬN CÁ NHÂN -->
+
+    <section class="reflection">
+
+        <h2>Cảm nhận cá nhân</h2>
+
+        <p>
+            Qua ba bài Lab, tôi hiểu rõ hơn cách
+            JavaScript giúp website trở nên tương tác.
+            Kiến thức về mảng và đối tượng có thể
+            áp dụng để quản lý danh sách sản phẩm.
+            DOM và sự kiện giúp xây dựng giỏ hàng,
+            xử lý biểu mẫu đăng ký và đặt hàng.
+            jQuery hỗ trợ tạo hiệu ứng và lấy dữ liệu
+            mà không cần tải lại toàn bộ trang.
+            Quá trình thực hành cũng giúp tôi cải thiện
+            khả năng tìm và sửa lỗi mã nguồn.
+            Đây là nền tảng để tôi tiếp tục phát triển
+            các website thương mại điện tử trong
+            những dự án tiếp theo.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Vũ Thị Ngọc Ánh | 87243020289 | UEH</p>
+
+        <a href="../index.html">
+            Quay về Portfolio chính
+        </a>
+
+        |
+
+        <a href="https://github.com/chloe8724/ecommerce-labs"
+           target="_blank">
+            Xem mã nguồn GitHub
+        </a>
+
+    </footer>
+
+</main>
+
+</body>
+</html>

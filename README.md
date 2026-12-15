@@ -27,23 +27,6 @@ Giá và số lượng sản phẩm là dữ liệu minh họa, không phải gi
 - Chọn khu vực TP. Hồ Chí Minh hoặc Hà Nội, tìm cửa hàng theo tên/địa chỉ, rồi chọn hoặc bấm lại để bỏ chọn.
 - Nhấn **Xác nhận thông tin nhận hàng** để xem phản hồi inline. Xác nhận thành công chỉ là thông báo demo, không phát sinh đơn.
 
-## Checklist kiểm tra trên Chrome
-
-### Desktop
-
-- [ ] Mở `index.html`, xác nhận CSS, JavaScript và bốn SVG hiển thị.
-- [ ] Giỏ hàng có bốn sản phẩm; tổng hàng là **253.000₫**.
-- [ ] Chuyển qua lại hai phương thức; chỉ biểu mẫu tương ứng hiển thị và tóm tắt cập nhật.
-- [ ] Thử tìm tên/địa chỉ cửa hàng ở từng khu vực; kiểm tra kết quả rỗng.
-- [ ] Chọn một cửa hàng, kiểm tra trạng thái được chọn và địa chỉ trong tóm tắt; bấm lần nữa để bỏ chọn.
-- [ ] Xác nhận khi thiếu trường/cửa hàng; kiểm tra lỗi hiển thị. Thử số điện thoại hợp lệ và không hợp lệ.
-- [ ] Điền thông tin hợp lệ cho mỗi phương thức; xác nhận chỉ hiện thông báo demo.
-
-### Mobile
-
-- [ ] Trong DevTools, chọn chế độ điện thoại (ví dụ 375px); xác nhận không có cuộn ngang.
-- [ ] Kiểm tra giỏ hàng, form và cửa hàng xếp một cột; nút đủ lớn để chạm.
-- [ ] Thử nhập bằng bàn phím điện thoại và hoàn tất các luồng xác nhận tương tự desktop.
 
 ## Giải thích để trình bày
 

@@ -1,0 +1,671 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Frontend</title>
+
+    <link rel="stylesheet" href="report.css">
+
+    <style>
+        /* THANH ĐIỀU HƯỚNG */
+        header {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        header nav {
+            margin-left: auto;
+        }
+
+        /* BỐ CỤC PHẦN GIỚI THIỆU */
+        .hero {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            align-items: center;
+            gap: 48px;
+        }
+
+        .hero-content {
+            min-width: 0;
+        }
+
+        /* THÔNG TIN SINH VIÊN */
+        .student-info {
+            border-top: 1px solid rgba(255, 255, 255, 0.25);
+            padding-top: 16px;
+            margin: 22px 0 26px;
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        .student-info span {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: #dfc5ad;
+            margin-bottom: 8px;
+        }
+
+        .student-info h3 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #fff5e5;
+            margin: 0 0 6px;
+        }
+
+        .hero .student-info p {
+            font-size: 14px;
+            color: #dfc5ad;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        /* CÁC NÚT ĐIỀU HƯỚNG */
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .game-link {
+            color: #fff7e9;
+            text-decoration: none;
+        }
+
+        .game-link:hover {
+            text-decoration: underline;
+        }
+
+        /* ẨN KẾT QUẢ KHÔNG KHỚP TÌM KIẾM */
+        #labcards article[hidden] {
+            display: none;
+        }
+
+        /* RESPONSIVE */
+        @media screen and (max-width: 768px) {
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .student-info h3 {
+                font-size: 20px;
+            }
+
+            header nav {
+                margin-left: 0;
+            }
+
+            header {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ====================================== -->
+    <!-- THANH ĐIỀU HƯỚNG                       -->
+    <!-- ====================================== -->
+
+    <header>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="#lab">Nhóm 1</a>
+            <a href="#game">Nhóm 3</a>
+        </nav>
+    </header>
+
+
+    <!-- ====================================== -->
+    <!-- PHẦN GIỚI THIỆU                        -->
+    <!-- ====================================== -->
+
+    <div class="hero">
+
+        <!-- CỘT TRÁI: NỘI DUNG GIỚI THIỆU -->
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                Báo cáo thực hành · Lab 07
+            </span>
+
+            <h1>
+                Advanced<br>
+                Frontend.
+            </h1>
+
+            <p>
+                Hành trình thực hành CSS nâng cao, xây dựng
+                giao diện responsive và rèn luyện tư duy
+                lập trình qua game.
+            </p>
+
+            <!-- THÔNG TIN SINH VIÊN -->
+            <div class="student-info">
+
+                <span>SINH VIÊN THỰC HIỆN</span>
+
+                <h3>Vũ Thị Ngọc Ánh</h3>
+
+                <p>MSSV: 87243020289 · UEH</p>
+
+            </div>
+
+            <!-- NÚT ĐIỀU HƯỚNG -->
+            <div class="hero-actions">
+
+                <a class="btn" href="#lab">
+                    Khám phá bài Lab ↓
+                </a>
+
+                <a class="game-link" href="#game">
+                    Xem Game →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CỘT PHẢI: THỐNG KÊ BÀI TẬP -->
+        <div class="stats">
+
+            <div>
+                <strong>19</strong>
+                Exercise
+            </div>
+
+            <div>
+                <strong>03</strong>
+                Game
+            </div>
+
+            <div>
+                <strong>89</strong>
+                Ảnh Game
+            </div>
+
+            <div>
+                <strong>02</strong>
+                Nhóm bài
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ====================================== -->
+    <!-- NỘI DUNG CHÍNH                         -->
+    <!-- ====================================== -->
+
+    <main>
+
+        <!-- NHÓM 1: LAB ADVANCED FRONTEND -->
+        <section id="lab">
+
+            <span class="eyebrow">
+                01 / Advanced CSS
+            </span>
+
+            <h2>Nhóm 1 — Lab Advanced Frontend</h2>
+
+            <p class="muted">
+                Mã nguồn và kết quả thực hành của 19 Exercise.
+            </p>
+
+            <!-- THANH TÌM KIẾM -->
+            <input
+                type="search"
+                id="search"
+                placeholder="Tìm bài tập theo tên hoặc số…"
+                aria-label="Tìm bài tập"
+            >
+
+            <!-- DANH SÁCH BÀI TẬP -->
+            <div class="grid" id="labcards">
+
+                <!-- Exercise 01 -->
+                <article>
+                    <small>EXERCISE 01</small>
+
+                    <h3>7.01 — Document Flow</h3>
+
+                    <a class="btn" href="lab07-exercise01.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-01.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 02 -->
+                <article>
+                    <small>EXERCISE 02</small>
+
+                    <h3>7.02 — Relative Positioning</h3>
+
+                    <a class="btn" href="lab07-exercise02.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-02.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 03 -->
+                <article>
+                    <small>EXERCISE 03</small>
+
+                    <h3>7.03 — Absolute Positioning</h3>
+
+                    <a class="btn" href="lab07-exercise03.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-03.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 04 -->
+                <article>
+                    <small>EXERCISE 04</small>
+
+                    <h3>7.04 — Stacking using Z-index</h3>
+
+                    <a class="btn" href="lab07-exercise04.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-04.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 05 -->
+                <article>
+                    <small>EXERCISE 05</small>
+
+                    <h3>7.05 — Floating Elements</h3>
+
+                    <a class="btn" href="lab07-exercise05.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-05.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 06 -->
+                <article>
+                    <small>EXERCISE 06</small>
+
+                    <h3>7.06 — Floating in a Container</h3>
+
+                    <a class="btn" href="lab07-exercise06.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-06.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 07 -->
+                <article>
+                    <small>EXERCISE 07</small>
+
+                    <h3>7.07 — Floating Multiple Items</h3>
+
+                    <a class="btn" href="lab07-exercise07.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-07.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 08 -->
+                <article>
+                    <small>EXERCISE 08</small>
+
+                    <h3>7.08 — Floating and Clearing</h3>
+
+                    <a class="btn" href="lab07-exercise08.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-08.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 09 -->
+                <article>
+                    <small>EXERCISE 09</small>
+
+                    <h3>7.09 — Using Positioning</h3>
+
+                    <a class="btn" href="lab07-exercise09.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-09.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 10 -->
+                <article>
+                    <small>EXERCISE 10</small>
+
+                    <h3>7.10 — Two-column Layout</h3>
+
+                    <a class="btn" href="lab07-exercise10.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-10.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 11 -->
+                <article>
+                    <small>EXERCISE 11</small>
+
+                    <h3>7.11 — Three-column Layout</h3>
+
+                    <a class="btn" href="lab07-exercise11.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-11.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 12 -->
+                <article>
+                    <small>EXERCISE 12</small>
+
+                    <h3>7.12 — Media Queries</h3>
+
+                    <a class="btn" href="lab07-exercise12.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-12.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 13 -->
+                <article>
+                    <small>EXERCISE 13</small>
+
+                    <h3>7.13 — Setting the Viewport</h3>
+
+                    <a class="btn" href="lab07-exercise13.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-13.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 14 -->
+                <article>
+                    <small>EXERCISE 14</small>
+
+                    <h3>7.14 — Transforms</h3>
+
+                    <a class="btn" href="lab07-exercise14.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-14.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 15 -->
+                <article>
+                    <small>EXERCISE 15</small>
+
+                    <h3>7.15 — Transitions</h3>
+
+                    <a class="btn" href="lab07-exercise15.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-15.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 16 -->
+                <article>
+                    <small>EXERCISE 16</small>
+
+                    <h3>7.16 — More Transitions</h3>
+
+                    <a class="btn" href="lab07-exercise16.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-16.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 17 -->
+                <article>
+                    <small>EXERCISE 17</small>
+
+                    <h3>7.17 — Filters</h3>
+
+                    <a class="btn" href="lab07-exercise17.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-17.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 18 -->
+                <article>
+                    <small>EXERCISE 18</small>
+
+                    <h3>7.18 — Animations</h3>
+
+                    <a class="btn" href="lab07-exercise18.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-18.html">Mã nguồn</a>
+                </article>
+
+
+                <!-- Exercise 19 -->
+                <article>
+                    <small>EXERCISE 19</small>
+
+                    <h3>7.19 — Using Bootstrap</h3>
+
+                    <a class="btn" href="lab07-exercise19.html">
+                        Xem kết quả
+                    </a>
+
+                    <a href="source-19.html">Mã nguồn</a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================== -->
+        <!-- NHÓM 3: GAME LẬP TRÌNH                  -->
+        <!-- ====================================== -->
+
+        <section id="game">
+
+            <span class="eyebrow">
+                03 / Learning by playing
+            </span>
+
+            <h2>Nhóm 3 — Game lập trình</h2>
+
+            <p class="muted">
+                Minh chứng thực hành theo từng màn chơi
+                và thứ tự trong báo cáo.
+            </p>
+
+            <div class="grid">
+
+                <!-- GAME 01: FLEXBOX FROGGY -->
+                <article class="gamecard">
+
+                    <a href="games/flexbox-froggy/index.html">
+
+                        <img
+                            src="games/flexbox-froggy/evidence-01-1.webp"
+                            alt="Flexbox Froggy"
+                            loading="lazy"
+                        >
+
+                    </a>
+
+                    <div class="inner">
+
+                        <small>Game 01 · CSS Flexbox</small>
+
+                        <h3>Flexbox Froggy</h3>
+
+                        <p>24 ảnh minh chứng</p>
+
+                        <a
+                            class="btn"
+                            href="games/flexbox-froggy/index.html"
+                        >
+                            Khám phá →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GAME 02: CSS GRID GARDEN -->
+                <article class="gamecard">
+
+                    <a href="games/grid-garden/index.html">
+
+                        <img
+                            src="games/grid-garden/evidence-01-1.webp"
+                            alt="CSS Grid Garden"
+                            loading="lazy"
+                        >
+
+                    </a>
+
+                    <div class="inner">
+
+                        <small>Game 02 · CSS Grid</small>
+
+                        <h3>CSS Grid Garden</h3>
+
+                        <p>28 ảnh minh chứng</p>
+
+                        <a
+                            class="btn"
+                            href="games/grid-garden/index.html"
+                        >
+                            Khám phá →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GAME 03: CODECOMBAT -->
+                <article class="gamecard">
+
+                    <a href="games/codecombat/index.html">
+
+                        <img
+                            src="games/codecombat/evidence-01-1.webp"
+                            alt="CodeCombat"
+                            loading="lazy"
+                        >
+
+                    </a>
+
+                    <div class="inner">
+
+                        <small>Game 03 · JavaScript</small>
+
+                        <h3>CodeCombat</h3>
+
+                        <p>37 ảnh minh chứng</p>
+
+                        <a
+                            class="btn"
+                            href="games/codecombat/index.html"
+                        >
+                            Khám phá →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ====================================== -->
+    <!-- CHÂN TRANG                             -->
+    <!-- ====================================== -->
+
+    <footer>
+        Phát triển ứng dụng thương mại điện tử · Advanced Frontend
+    </footer>
+
+
+    <!-- ====================================== -->
+    <!-- JAVASCRIPT: TÌM KIẾM EXERCISE           -->
+    <!-- ====================================== -->
+
+    <script>
+
+        const searchInput = document.querySelector("#search");
+
+        const labCards = document.querySelectorAll(
+            "#labcards article"
+        );
+
+        searchInput.addEventListener("input", function () {
+
+            const keyword = searchInput.value
+                .trim()
+                .toLowerCase();
+
+            labCards.forEach(function (card) {
+
+                const content = card.textContent.toLowerCase();
+
+                card.hidden = !content.includes(keyword);
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>

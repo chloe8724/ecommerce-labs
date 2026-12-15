@@ -1,0 +1,127 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>7.17 — Filters</title><link rel="stylesheet" href="report.css"></head><body><header><small>PHÁT TRIỂN ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ</small><h1>7.17 — Filters</h1><nav><a href="index.html">Trang chủ</a><a href="index.html#lab">Nhóm 1</a><a href="index.html#game">Nhóm 3</a></nav></header><main><p><a class="btn" href="lab07-exercise17.html">Mở kết quả thực hành</a></p><ul></ul><h2>lab07-exercise17.html</h2><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+   &lt;meta charset=&quot;utf-8&quot;&gt;
+   &lt;title&gt;Chapter 7&lt;/title&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css?family=Open+Sans&quot; rel=&quot;stylesheet&quot;&gt;    
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;lab07-exercise17.css&quot; /&gt;
+
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;main&gt;
+  &lt;h2&gt;CSS3 Filters&lt;/h2&gt;
+  &lt;figure&gt;
+    &lt;img alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;Original&lt;/figcaption&gt;
+  &lt;/figure&gt;
+  
+  &lt;figure&gt;
+    &lt;img class=&quot;saturate&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;saturate(3)&lt;/figcaption&gt;
+  &lt;/figure&gt;  
+
+  &lt;figure&gt;
+    &lt;img class=&quot;grayscale&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;grayscale(100%)&lt;/figcaption&gt;
+  &lt;/figure&gt; 
+
+  &lt;figure&gt;
+    &lt;img class=&quot;contrast&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;contrast(160%)&lt;/figcaption&gt;
+  &lt;/figure&gt; 
+
+  &lt;figure&gt;
+    &lt;img class=&quot;brightness&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;brightness(30%)&lt;/figcaption&gt;
+  &lt;/figure&gt; 
+
+  &lt;figure&gt;
+    &lt;img class=&quot;blur&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;blur(3px)&lt;/figcaption&gt;
+  &lt;/figure&gt; 
+  
+  &lt;figure&gt;
+    &lt;img class=&quot;invert&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;invert(100%)&lt;/figcaption&gt;
+  &lt;/figure&gt; 
+
+  &lt;figure&gt;
+    &lt;img class=&quot;sepia&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;sepia(100%)&lt;/figcaption&gt;
+  &lt;/figure&gt; 
+
+  &lt;figure&gt;
+    &lt;img class=&quot;huerotate&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;huerotate(90deg)&lt;/figcaption&gt;
+  &lt;/figure&gt; 
+
+  &lt;figure&gt;
+    &lt;img class=&quot;filter-opacity&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;opacity(50%)&lt;/figcaption&gt;
+  &lt;/figure&gt; 
+    
+  &lt;figure&gt;
+    &lt;img class=&quot;combo-1&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;Combo 1&lt;/figcaption&gt;
+  &lt;/figure&gt;  
+    
+  &lt;figure&gt;
+    &lt;img class=&quot;combo-2&quot; alt=&quot;Self Portrait in a Straw Hat&quot; src=&quot;images/Lebrun.jpg&quot;&gt;
+    &lt;figcaption&gt;Combo 2&lt;/figcaption&gt;
+  &lt;/figure&gt;     
+
+
+&lt;/main&gt; 
+&lt;/body&gt;
+&lt;/html&gt;</pre><h2>lab07-exercise17.css</h2><pre>body
+{
+   font-family: &quot;Open Sans&quot;, &quot;Arial&quot;, sns-serif;
+   margin: 0;
+   padding: 0;
+   background-color: white; 
+   min-width: 800px;
+   min-height: 400px
+}
+article {
+   margin: 1em;
+}
+article h2 {
+   width: 100%;
+   text-align:center;
+}
+figure
+{
+   float: left; 
+   margin: 0 8em 0 0;
+   padding: 0;
+   transition: all 1s
+}
+figcaption {
+   text-align: center;
+   font-size: .9em;
+   font-weight: bold;
+   margin-bottom: 2em;
+}
+img
+{
+   transition: all 1s;
+}
+
+/* Filter styles */
+
+
+/* Lab 7 completed */
+.saturate {filter:saturate(3);}
+.grayscale {filter:grayscale(100%);}
+.contrast {filter:contrast(160%);}
+.brightness {filter:brightness(30%);}
+.blur {filter:blur(3px);}
+.invert {filter:invert(100%);}
+.sepia {filter:sepia(100%);}
+.huerotate {filter:hue-rotate(90deg);}
+.filter-opacity {filter:opacity(50%);}
+.combo-1 {filter:brightness(1.5) contrast(3) grayscale(0.6) invert(0.23) sepia(0.2);}
+.combo-2 {filter:brightness(1.3) contrast(1.1) hue-rotate(180deg) saturate(2);}
+img:hover {filter:none;}
+</pre></main><footer>Advanced Frontend · Báo cáo thực hành</footer></body></html>

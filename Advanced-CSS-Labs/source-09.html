@@ -1,0 +1,69 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>7.09 — Using Positioning</title><link rel="stylesheet" href="report.css"></head><body><header><small>PHÁT TRIỂN ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ</small><h1>7.09 — Using Positioning</h1><nav><a href="index.html">Trang chủ</a><a href="index.html#lab">Nhóm 1</a><a href="index.html#game">Nhóm 3</a></nav></header><main><p><a class="btn" href="lab07-exercise09.html">Mở kết quả thực hành</a></p><ul></ul><h2>lab07-exercise09.html</h2><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+   &lt;meta charset=&quot;utf-8&quot;&gt;
+   &lt;title&gt;Chapter 7&lt;/title&gt;
+   &lt;link rel=&quot;stylesheet&quot; href=&quot;lab07-exercise09.css&quot; /&gt;       
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;article&gt;
+
+&lt;figure&gt;
+   &lt;img src=&quot;images/828.jpg&quot; alt=&quot;&quot; /&gt;
+   &lt;figcaption&gt;British Museum&lt;/figcaption&gt;
+&lt;img src=&quot;images/new-banner.png&quot; alt=&quot;New&quot; class=&quot;overlayed&quot; /&gt;
+&lt;/figure&gt;
+
+
+&lt;p &gt;When, while the lovely valley teems with vapour around me, etc &lt;/p&gt;
+
+&lt;/article&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre><h2>lab07-exercise09.css</h2><pre>body {
+   font-size: 1.1em;
+}
+
+h1 { font-size: 1.5em; }
+
+article {
+   background-color: #898989;
+   margin: 5px 100px;
+   padding: 5px 20px;
+}
+
+
+
+figure {    
+   border: 1pt solid #262626; 
+   background-color: #c1c1c1;
+   padding: 10px;
+   width: 200px;
+   margin: 10px;
+
+}
+figcaption {
+   width: 100px;
+   background-color: black;
+   color:white;
+   opacity: 0.6;
+   width: 140px;
+   height: 20px;
+   padding: 5px;
+
+   
+}
+
+
+
+
+
+
+
+
+
+/* Lab 7 completed */
+figure {position:relative;}
+figcaption {position:absolute;top:130px;left:10px;}
+.overlayed {position:absolute;top:10px;left:10px;}
+</pre></main><footer>Advanced Frontend · Báo cáo thực hành</footer></body></html>

@@ -1,0 +1,98 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>7.16 — More Transitions</title><link rel="stylesheet" href="report.css"></head><body><header><small>PHÁT TRIỂN ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ</small><h1>7.16 — More Transitions</h1><nav><a href="index.html">Trang chủ</a><a href="index.html#lab">Nhóm 1</a><a href="index.html#game">Nhóm 3</a></nav></header><main><p><a class="btn" href="lab07-exercise16.html">Mở kết quả thực hành</a></p><ul></ul><h2>lab07-exercise16.html</h2><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+   &lt;meta charset=&quot;utf-8&quot;&gt;
+   &lt;title&gt;Chapter 7&lt;/title&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css?family=Open+Sans&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css?family=Lobster&quot; rel=&quot;stylesheet&quot;&gt;  
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;lab07-exercise16.css&quot;  /&gt;    
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+    &lt;h2&gt;Share Your Travels&lt;/h2&gt;
+    &lt;nav&gt;&lt;img src=&quot;images/menu.png&quot;&gt;      &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;section&gt;
+   &lt;figure&gt;
+      &lt;img src=&quot;images/224.jpg&quot;&gt;
+      &lt;figcaption&gt;Battle Castle, UK&lt;/figcaption&gt;
+   &lt;/figure&gt;
+   &lt;figure&gt;
+      &lt;img src=&quot;images/776.jpg&quot;&gt;
+      &lt;figcaption&gt;Sunset, Santorini&lt;/figcaption&gt;
+   &lt;/figure&gt;
+      &lt;figure&gt;
+      &lt;img src=&quot;images/300.jpg&quot;&gt;
+      &lt;figcaption&gt;Lucca, Italy&lt;/figcaption&gt;
+   &lt;/figure&gt;
+      &lt;figure&gt;
+      &lt;img src=&quot;images/858.jpg&quot;&gt;
+      &lt;figcaption&gt;Verona, Italy&lt;/figcaption&gt;
+   &lt;/figure&gt;
+&lt;/section&gt;
+    
+&lt;/body&gt;
+&lt;/html&gt;</pre><h2>lab07-exercise16.css</h2><pre>p, h1, h2, h3, ul, li, body {
+    padding: 0;
+    margin: 0;   
+    font-family: &quot;Open Sans&quot;, &quot;Arial&quot;, sans-serif;
+}
+header {
+    padding: 10px;
+    width: auto; 
+    margin: 0 0;
+    background-color: #1A237E;   
+    color: #FAFAFA;
+    height: 30px;
+}
+header h2 {    
+    float: left;
+    font-size: 18pt;  
+    margin-left:10px;
+    font-family: Lobster, &quot;Times New Roman&quot;, serif
+}
+header nav {
+    float: right;  
+    margin: 10px 15px 10px 10px;
+    top: 5px;
+}
+
+body {
+   background-color: #D7CCC8;
+}
+section {
+   margin-top: 3em;
+   display: flex;
+}
+figure img {
+   max-width: 100%;
+}
+figure {
+   margin: 1em;
+   padding: 1em;
+   background-color: white;
+   width: 200px;
+   display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: center;   
+
+}
+
+figcaption {
+   margin-top: 0.75em;
+   font-weight: bold;
+   font-size: 1em;
+}
+
+figure:hover {
+   background-color: #263238;
+   color: white;
+   box-shadow: 10px 10px 32px -4px rgba(0,0,0,0.75);
+   transform: scale(1.75);
+}
+/* Lab 7 completed */
+figure:hover {transition:all 1s ease-in 0.25s;}
+figure {transition:all 0.6s ease-out 0.25s;}
+</pre></main><footer>Advanced Frontend · Báo cáo thực hành</footer></body></html>

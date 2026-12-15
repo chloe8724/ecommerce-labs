@@ -1,0 +1,24 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>7.18 — Animations</title><link rel="stylesheet" href="report.css"></head><body><header><small>PHÁT TRIỂN ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ</small><h1>7.18 — Animations</h1><nav><a href="index.html">Trang chủ</a><a href="index.html#lab">Nhóm 1</a><a href="index.html#game">Nhóm 3</a></nav></header><main><p><a class="btn" href="lab07-exercise18.html">Mở kết quả thực hành</a></p><ul></ul><h2>lab07-exercise18.html</h2><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+   &lt;meta charset=&quot;utf-8&quot;&gt;
+   &lt;title&gt;Chapter 7&lt;/title&gt;
+   &lt;link rel=&quot;stylesheet&quot; href=&quot;lab07-exercise18.css&quot;  /&gt; 
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div class=&quot;box&quot;&gt; &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre><h2>lab07-exercise18.css</h2><pre>.box {
+    background-color: green;
+    width: 100px;
+    height: 100px;
+    margin: 100px;
+
+
+}
+/* Lab 7 completed */
+@keyframes animOne {from {opacity:1;margin-left:100px;} to {opacity:.5;transform:scale(1.5) rotate(90deg);margin-left:400px;}}
+@keyframes animTwo {25% {background-color:red;transform:scale(1.5) rotate(90deg);margin-left:400px;} 50% {background-color:yellow;transform:scale(1);margin-top:400px;border-radius:100%;} 75% {background-color:blue;margin-left:100px;transform:scale(.5);} 100% {background-color:green;border-radius:0;margin-top:100px;transform:scale(1) rotate(0);}}
+.box {animation:animTwo 5s ease-out 1s 3;}
+</pre></main><footer>Advanced Frontend · Báo cáo thực hành</footer></body></html>
